@@ -1,0 +1,4 @@
+--- Assembling test05.asm ---
+Successfully generated binary object file: test05.bin
+Successfully generated listing file: test05.lst
+Assembly completed successfully.

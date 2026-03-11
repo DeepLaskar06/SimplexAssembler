@@ -1,0 +1,4 @@
+--- Assembling test3.asm ---
+Successfully generated binary object file: test3.bin
+Successfully generated listing file: test3.lst
+Assembly completed successfully.
